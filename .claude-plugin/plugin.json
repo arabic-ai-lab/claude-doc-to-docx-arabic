@@ -1,13 +1,13 @@
 {
   "name": "doc-to-word-rtl",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Converts a Claude Doc to Word (.docx): Arabic docs right-to-left in a Saudi thesis style, English docs in APA 7, with pictures and charts.",
   "author": {
-    "name": "EngDawood",
-    "url": "https://github.com/EngDawood"
+    "name": "Dawood Saleh",
+    "url": "https://dwdlab.dev"
   },
-  "homepage": "https://github.com/EngDawood/claude-doc-to-docx-arabic",
-  "repository": "https://github.com/EngDawood/claude-doc-to-docx-arabic",
+  "homepage": "https://github.com/arabic-ai-lab/claude-doc-to-docx-arabic",
+  "repository": "https://github.com/arabic-ai-lab/claude-doc-to-docx-arabic",
   "license": "MIT",
   "keywords": [
     "arabic",
