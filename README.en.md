@@ -33,7 +33,7 @@ If something goes wrong along the way, it names the cause, proposes a fix to the
 ### Claude Code
 
 ```
-/plugin marketplace add EngDawood/claude-doc-to-docx-arabic
+/plugin marketplace add arabic-ai-lab/claude-doc-to-docx-arabic
 /plugin install doc-to-word-rtl@doc-to-docx-arabic
 ```
 
@@ -47,7 +47,7 @@ To update later:
 ### Any agent that supports `skills`
 
 ```bash
-npx skills add EngDawood/claude-doc-to-docx-arabic --skill arabic-docx
+npx skills add arabic-ai-lab/claude-doc-to-docx-arabic --skill arabic-docx
 ```
 
 ### Manual
@@ -133,4 +133,6 @@ Open a pull request, and bump `version` in `.claude-plugin/plugin.json` with eve
 
 ## License
 
-MIT
+Built by **Dawood Saleh**: [dwdlab.dev](https://dwdlab.dev), X: [@dawoodev](https://x.com/dawoodev).
+
+[MIT](LICENSE). Using and modifying it is free. If you republish it, you must keep the copyright notice with the author's name; do not remove it or present the work as your own.

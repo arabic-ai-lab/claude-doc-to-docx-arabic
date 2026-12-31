@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "doc-to-docx-arabic",
   "owner": {
-    "name": "EngDawood",
-    "url": "https://github.com/EngDawood"
+    "name": "Dawood Saleh",
+    "url": "https://dwdlab.dev"
   },
   "metadata": {
     "description": "Claude Doc to Word, Arabic RTL and English APA 7."

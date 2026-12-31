@@ -37,7 +37,7 @@
 <div dir="ltr">
 
 ```
-/plugin marketplace add EngDawood/claude-doc-to-docx-arabic
+/plugin marketplace add arabic-ai-lab/claude-doc-to-docx-arabic
 /plugin install doc-to-word-rtl@doc-to-docx-arabic
 ```
 
@@ -59,7 +59,7 @@
 <div dir="ltr">
 
 ```bash
-npx skills add EngDawood/claude-doc-to-docx-arabic --skill arabic-docx
+npx skills add arabic-ai-lab/claude-doc-to-docx-arabic --skill arabic-docx
 ```
 
 </div>
@@ -159,6 +159,8 @@ claude-doc-to-docx-arabic/
 
 ## الترخيص
 
-MIT
+من تطوير **داوود صالح**: [dwdlab.dev](https://dwdlab.dev)، وعلى X: [@dawoodev](https://x.com/dawoodev).
+
+[MIT](LICENSE). الاستخدام والتعديل مسموحان مجاناً. وعند إعادة النشر يجب إبقاء إشعار الحقوق باسم المؤلف، فلا تحذفه ولا تنسب العمل إلى نفسك.
 
 </div>
